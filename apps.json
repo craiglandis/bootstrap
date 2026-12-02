@@ -1146,6 +1146,13 @@
     "Notes": ""
   },
   {
+    "Name": "Todoist",
+    "ChocolateyName": "",
+    "WingetName": "Doist.Todoist",
+    "Groups": ["PC"],
+    "Notes": ""
+  },
+  {
     "Name": "Tubi",
     "ChocolateyName": "",
     "WingetName": "9N1SV6841F0B",
