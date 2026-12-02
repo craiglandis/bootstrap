@@ -868,6 +868,13 @@
     "Notes": "OneNote for Windows 10 is still installable via winget though doesn't show up when searching for it."
   },
   {
+    "Name": "NodeJS",
+    "ChocolateyName": "",
+    "WingetName": "OpenJS.NodeJS.LTS",
+    "Groups": ["PC","Media"],
+    "Notes": ""
+  },
+  {
     "Name": "Open Video Downloader",
     "ChocolateyName": "",
     "WingetName": "jely2002.youtube-dl-gui",
