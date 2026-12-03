@@ -189,6 +189,13 @@
     "Notes": ""
   },
   {
+    "Name": "CapFrameX",
+    "ChocolateyName": "",
+    "WingetName": "CXWorld.CapFrameX",
+    "Groups": [],
+    "Notes": "capframex.com Benchmarking Tool - Record Frames per Second (FPS), Frametime and Sensors while running your favourite game"
+  },
+  {
     "Name": "ChatGPT",
     "ChocolateyName": "",
     "WingetName": "9NT1R1C2HH7J",
