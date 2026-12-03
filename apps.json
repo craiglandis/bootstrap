@@ -854,6 +854,13 @@
     "Notes": "msstore XPFFH613W8V6LV"
   },
   {
+    "Name": "Ollama",
+    "ChocolateyName": "",
+    "WingetName": "Ollama.Ollama",
+    "Groups": [],
+    "Notes": ""
+  },
+  {
     "Name": "OneDrive",
     "ChocolateyName": "",
     "WingetName": "Microsoft.OneDrive",
