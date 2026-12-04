@@ -1039,7 +1039,7 @@
   {
     "Name": "Rufus",
     "ChocolateyName": "rufus.portable",
-    "WingetName": "",
+    "WingetName": "Rufus.Rufus",
     "Groups": ["PC"],
     "Notes": "Winget doesn't have a portable one, only Rufus.Rufus and 9PC3H3V7Q9CH for msstore"
   },
