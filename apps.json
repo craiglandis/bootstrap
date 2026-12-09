@@ -77,6 +77,13 @@
     "Notes": "As of Aug 2025, AIMP.AIMP Winget package from source winget is way out of date, from source msstore even more so, choco package is current, website is www.aimp.ru"
   },
   {
+    "Name": "AnyBurn",
+    "ChocolateyName": "",
+    "WingetName": "PowerSoftware.AnyBurn",
+    "Groups": [],
+    "Notes": "free version lets you edit and save ISOs>300 MB"
+  },
+  {
     "Name": "Apple Devices",
     "ChocolateyName": "",
     "WingetName": "9NP83LWLPZ9K",
