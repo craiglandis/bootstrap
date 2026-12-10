@@ -449,6 +449,13 @@
     "Notes": ""
   },
   {
+    "Name": "Gemini",
+    "ChocolateyName": "",
+    "WingetName": "Google.GeminiDesktop",
+    "Groups": ["HV","PC","QUICKVM","VM"],
+    "Notes": ""
+  },
+  {
     "Name": "Git",
     "ChocolateyName": "git",
     "WingetName": "Git.Git",
