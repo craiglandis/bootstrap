@@ -868,6 +868,13 @@
     "Notes": "msstore XPFFH613W8V6LV"
   },
   {
+    "Name": "Obsidian",
+    "ChocolateyName": "",
+    "WingetName": "Obsidian.Obsidian",
+    "Groups": ["Media","PC"],
+    "Notes": "Markdown viewer/editor"
+  },
+  {
     "Name": "Ollama",
     "ChocolateyName": "",
     "WingetName": "Ollama.Ollama",
