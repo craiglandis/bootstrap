@@ -1197,7 +1197,7 @@ public static extern int PowerGetEffectiveOverlayScheme(out Guid EffectiveOverla
 	$cpuProductName = $win32_Processor.Name.Split(' ')[-1].Trim()
 	$cpuProductName = $win32_Processor.Name.Split('@')[0].Replace('(R)', '').Replace('(TM)', '').Replace('  ', ' ').Split(' ')[-1].Trim()
 	# $cpuProductName = $win32_Processor.Name.Split(' ') | Where-Object {$_ -match '-'}
-
+    $pcSystemType = $win32_ComputerSystem.PCSystemType
 	switch ($pcSystemType)
 	{
 		# https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-computersystem
