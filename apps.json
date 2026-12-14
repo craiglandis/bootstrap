@@ -588,6 +588,13 @@
     "Notes": ""
   },
   {
+    "Name": "JetBrains Mono Nerd Font",
+    "ChocolateyName": "",
+    "WingetName": "DEVCOM.JetBrainsMonoNerdFont",
+    "Groups": ["Media","PC"],
+    "Notes": ""
+  },
+  {
     "Name": "kubectl",
     "ChocolateyName": "kubernetes-cli",
     "WingetName": "",
