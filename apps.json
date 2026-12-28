@@ -1234,9 +1234,9 @@
   {
     "Name": "VLC",
     "ChocolateyName": "",
-    "WingetName": "VideoLAN.VLC",
-    "Groups": ["Media"],
-    "Notes": "msstore version is XPDM1ZW6815MQM"
+    "WingetName": "XPDM1ZW6815MQM",
+    "Groups": ["PC","Media"],
+    "Notes": "Prefer msstore version XPDM1ZW6815MQM over winget VideoLAN.VLC package which often has hash mismatches"
   },
   {
     "Name": "WDK",
