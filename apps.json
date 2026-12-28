@@ -1034,7 +1034,7 @@
     "ChocolateyName": "python",
     "WingetName": "Python.PythonInstallManager",
     "Groups": ["HV","VM"],
-    "Notes": "After Python.PythonInstallManager is installed, run: & 'C:\\Program Files\\PyManager\\py.exe' install 3"
+    "Notes": "Run 'py.exe install 3' after installing Python.PythonInstallManager to finish the Python install"
   },
   {
     "Name": "qBittorrent",
