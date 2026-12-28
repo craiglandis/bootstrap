@@ -819,11 +819,11 @@
     "Notes": "Nerd fonts have additional glyphs, icons, and ligatures that regular fonts do not"
   },
   {
-    "Name": "Node.js",
+    "Name": "NodeJS",
     "ChocolateyName": "",
-    "WingetName": "OpenJS.NodeJS",
-    "Groups": [],
-    "Notes": "Winget package appears to be more current, on 2022-05-24, chocolatey (package 'nodejs') had 17.9.0, winget (package 'OpenJS.NodeJS') had 18.2.0, which at that time was the latest on https://github.com/nodejs/node/releases"
+    "WingetName": "OpenJS.NodeJS.LTS",
+    "Groups": ["PC","Media"],
+    "Notes": ""
   },
   {
     "Name": "NordVPN",
@@ -861,13 +861,6 @@
     "Notes": "CLI tool for nvenc encoding https://github.com/rigaya/NVEnc/releases"
   },
   {
-    "Name": "oh-my-posh",
-    "ChocolateyName": "oh-my-posh",
-    "WingetName": "JanDeDobbeleer.OhMyPosh",
-    "Groups": [],
-    "Notes": ""
-  },
-  {
     "Name": "OBS Studio",
     "ChocolateyName": "obs-studio",
     "WingetName": "OBSProject.OBSStudio",
@@ -880,6 +873,13 @@
     "WingetName": "Obsidian.Obsidian",
     "Groups": ["Media","PC"],
     "Notes": "Markdown viewer/editor"
+  },
+  {
+    "Name": "oh-my-posh",
+    "ChocolateyName": "oh-my-posh",
+    "WingetName": "JanDeDobbeleer.OhMyPosh",
+    "Groups": [],
+    "Notes": ""
   },
   {
     "Name": "Ollama",
@@ -903,23 +903,16 @@
     "Notes": ""
   },
   {
-    "Name": "OneNote for Windows 10",
+    "Name": "Open Video Downloader",
     "ChocolateyName": "",
-    "WingetName": "9WZDNCRFHVJL",
-    "Groups": [],
-    "Notes": "OneNote for Windows 10 is still installable via winget though doesn't show up when searching for it."
-  },
-  {
-    "Name": "NodeJS",
-    "ChocolateyName": "",
-    "WingetName": "OpenJS.NodeJS.LTS",
+    "WingetName": "jely2002.youtube-dl-gui",
     "Groups": ["PC","Media"],
     "Notes": ""
   },
   {
-    "Name": "Open Video Downloader",
+    "Name": "osquery",
     "ChocolateyName": "",
-    "WingetName": "jely2002.youtube-dl-gui",
+    "WingetName": "osquery.osquery",
     "Groups": ["PC","Media"],
     "Notes": ""
   },
