@@ -1106,7 +1106,6 @@
     "Groups": [],
     "Notes": "ssd.skhynix.com//download"
   },
-
   {
     "Name": "SoundCloud",
     "ChocolateyName": "",
@@ -1134,6 +1133,13 @@
     "WingetName": "Valve.Steam",
     "Groups": ["PC"],
     "Notes": ""
+  },
+  {
+    "Name": "SteamCMD",
+    "ChocolateyName": "",
+    "WingetName": "Valve.SteamCMD",
+    "Groups": ["PC"],
+    "Notes": "force_install_dir R:\\ValheimServer; login anonymous; app_update 896660"
   },
   {
     "Name": "Storage Explorer",
