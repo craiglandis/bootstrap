@@ -301,6 +301,13 @@
     "Notes": ""
   },
   {
+    "Name": "dnSpy",
+    "ChocolateyName": "",
+    "WingetName": "dnSpyEx.dnSpy",
+    "Groups": [],
+    "Notes": ""
+  },
+  {
     "Name": "Docker Desktop",
     "ChocolateyName": "docker-desktop",
     "WingetName": "Docker.DockerDesktop",
